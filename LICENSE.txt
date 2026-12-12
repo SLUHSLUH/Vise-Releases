@@ -1,0 +1,100 @@
+VISE MACRO LICENSE AGREEMENT
+
+Copyright (c) 2026 Lord Pig (@lord.pig) and applicable Vise Macro contributors.
+
+Original project credits: Lord Pig and the Vise Macro Discord server.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of the Software and its associated source code and documentation to use, inspect, copy, modify, compile, and redistribute the Software for non-commercial purposes, subject to the following conditions.
+
+1. GRANT AND SCOPE
+
+This license applies to all Vise Macro projects, versions, updates, and associated macro software released under its terms.
+
+The original copyright notice, creator credits, and this license must be retained in all copies, modified versions, and substantial portions of the Software.
+
+2. NON-COMMERCIAL USE
+
+The Software and its derivatives may not be sold, resold, rented, traded, monetized, or distributed in exchange for payment, subscriptions, donations, server boosts, digital currency, or other compensation without prior written permission from the applicable copyright holders.
+
+These restrictions also apply to indirect monetization, including bundling the Software with paid products or offering access as a benefit of paid memberships or premium services.
+
+Personal use, non-commercial educational use, modification, compilation, and free redistribution are permitted.
+
+3. ATTRIBUTION AND REPRESENTATION
+
+Modified versions must be clearly identified as unofficial releases and acknowledge Vise Macro as the original project.
+
+No person may falsely claim authorship of the original Software, remove required creator credits, or use Vise Macro's name, logo, or branding to impersonate an official release.
+
+Public availability of the source code does not constitute a transfer of copyright or dedication to the public domain.
+
+4. RESPONSIBLE USE
+
+Users are responsible for ensuring that their use of the Software complies with applicable laws and third-party terms of service.
+
+The Software is intended for authorized desktop automation, accessibility, education, and controlled testing.
+
+The Software may not be modified or distributed for malicious or unlawful purposes.
+
+5. TERMINATION
+
+The rights granted under this license terminate automatically if its conditions are violated.
+
+Upon termination, the violating party must cease using, copying, modifying, and distributing the Software under this license and remove copies in their possession, except where independently permitted or required by law.
+
+Termination does not affect the rights of third parties who previously received compliant copies and continue to comply with this license.
+
+The applicable copyright holders may reinstate terminated rights at their discretion.
+
+6. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, SECURITY, RELIABILITY, AND NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE AUTHORS, COPYRIGHT HOLDERS, CONTRIBUTORS, OR VISE MACRO COMMUNITY BE LIABLE FOR ANY CLAIM, DAMAGES, ACCOUNT SUSPENSIONS, PERMANENT BANS, DATA LOSS, SYSTEM INSTABILITY, AUDIO COMPLICATIONS, HARDWARE DAMAGE, OR OTHER LIABILITY ARISING FROM THE USE, MISUSE, MODIFICATION, OR DISTRIBUTION OF THE SOFTWARE.
+
+8. THIRD-PARTY COMPONENTS
+
+Third-party dependencies, libraries, and assets remain subject to their respective licenses. Nothing in this agreement supersedes or restricts permissions granted under those independent licenses.
+
+9. YOUR RIGHTS WITHIN VISE
+
+Whether you are affiliated with Vise, partnered with us, or simply a member of our community, you have the following rights:
+
+- The right to request the source code of any publicly released version of Vise Macro.
+- The right to request the source code of Vise's publicly available websites, excluding private credentials and sensitive backend components.
+- The right to question Vise and the safety of our software.
+- The right to independently scan, inspect, and review our publicly available software.
+- The right to request explanations regarding antivirus detections.
+- The right to responsibly report security vulnerabilities without fear of retaliation.
+- The right to respectfully criticize Vise, its software, and its development practices.
+- The right to publicly share accurate security findings.
+- The right to decide whether you trust or use our software.
+
+Good-faith security concerns, criticism, and honest mistakes shall not, by themselves, result in moderation action.
+
+The right to request source code does not guarantee access to proprietary software, confidential information, or private development resources.
+
+10. COMMUNITY BOUNDARIES
+
+Transparency does not mean that every private resource must be disclosed.
+
+- Knowingly spreading false accusations or fabricated evidence — Ban.
+- Requesting proprietary source code for paid software or private internal tools — Request may be denied.
+- Distributing malware, ransomware, token stealers, or other malicious software — Permanent ban.
+- Attempting to obtain private credentials, unauthorized license keys, or confidential user information — Permanent ban.
+- Harassing individuals or developers over security concerns — Moderation action.
+- Deliberately misrepresenting security reports or concealing known malicious functionality — Permanent ban.
+
+These community moderation policies are separate from the software licensing conditions. Community removal alone does not revoke otherwise valid software licensing rights.
+
+11. SEVERABILITY
+
+If any provision of this agreement is determined to be invalid or unenforceable, the remaining provisions shall continue to apply to the extent permitted by law.
+
+12. RESERVED RIGHTS
+
+All rights not expressly granted herein are reserved by their respective copyright holders.
+
+END OF AGREEMENT

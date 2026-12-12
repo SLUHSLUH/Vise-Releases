@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "repository": "SLUHSLUH/Vise-Releases",
+  "products": [
+    {
+      "id": "vise-macro",
+      "name": "Vise Macro",
+      "status": "unpublished",
+      "version": "5.4.0",
+      "release_tag": "macro-v5.4.0",
+      "asset": "Vise-Macro.exe",
+      "sha256": "a68319f80708a4ac796042cf3e2f8c32fe44c15d1c928488b98300bb84628cb6",
+      "size_bytes": 10173952
+    },
+    {
+      "id": "vise-ap-clash",
+      "name": "Vise AP Clash",
+      "status": "unpublished",
+      "version": "1.0.0",
+      "release_tag": "ap-clash-v1.0.0",
+      "asset": "Vise-AP-Clash.exe",
+      "sha256": "43fb1b02876182f31c5468e70fb6f235e89e1631c1aaffad3be66b27af86dc3a",
+      "size_bytes": 5591040
+    },
+    {
+      "id": "vise-pc-optimizer",
+      "name": "Vise PC Optimizer",
+      "status": "unpublished",
+      "version": null,
+      "release_tag": null,
+      "asset": "Vise-Optimizer.exe",
+      "sha256": "3fe6e63b14bf4939001314b0893b20cee50ef15b9ce444618a98d81a6285365d",
+      "size_bytes": 84992
+    }
+  ]
+}
