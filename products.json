@@ -5,7 +5,7 @@
     {
       "id": "vise-macro",
       "name": "Vise Macro",
-      "status": "unpublished",
+      "status": "published",
       "version": "5.4.0",
       "release_tag": "macro-v5.4.0",
       "asset": "Vise-Macro.exe",
@@ -15,7 +15,7 @@
     {
       "id": "vise-ap-clash",
       "name": "Vise AP Clash",
-      "status": "unpublished",
+      "status": "published",
       "version": "1.0.0",
       "release_tag": "ap-clash-v1.0.0",
       "asset": "Vise-AP-Clash.exe",
@@ -25,9 +25,9 @@
     {
       "id": "vise-pc-optimizer",
       "name": "Vise PC Optimizer",
-      "status": "unpublished",
-      "version": null,
-      "release_tag": null,
+      "status": "published",
+      "version": "1.0.0",
+      "release_tag": "optimizer-v1.0.0",
       "asset": "Vise-Optimizer.exe",
       "sha256": "3fe6e63b14bf4939001314b0893b20cee50ef15b9ce444618a98d81a6285365d",
       "size_bytes": 84992
