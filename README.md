@@ -1,10 +1,40 @@
-# Vise Releases setup
+# Vise Releases
 
-Local staging package; no releases have been published.
+Welcome to the official Vise software distribution repository. This repository hosts official releases, update information, and licensing documentation for Vise products.
 
-- Upload `products.json` and `LICENSE.txt` to the repository root.
-- Confirm the PC Optimizer release version before assigning its tag.
-- Upload each EXE under its corresponding release tag, with applicable license notices. The provided third-party notices are preserved; verify that each product's dependency notices are complete before distribution.
-- Set status to published only after verifying the uploaded asset and its SHA-256.
-- The original Vise Macro source archive remains separate and should be distributed with the applicable notices.
-- Hashes verify integrity against a trusted manifest; the manifest is not digitally signed yet. No launcher is included.
+## Available Products
+
+| Product | Version |
+|---|---|
+| Vise Macro | V5.4 |
+| Vise AP Clash | V1.0 |
+| Vise PC Optimizer | V1.0 |
+
+## Downloads
+
+All official releases are available here:
+
+https://github.com/SLUHSLUH/Vise-Releases/releases
+
+## Vise Hub
+
+This repository will serve as the official update and distribution service for Vise Hub, allowing users to download, manage, and update their Vise applications from one place.
+
+Vise Hub is currently in development.
+
+## Security & Transparency
+
+- SHA-256 hashes are provided for executable integrity verification.
+- Users are encouraged to independently inspect and review our software.
+- Security concerns and vulnerabilities may be reported to the Vise team.
+- Only download Vise products from official distribution sources.
+
+## Licensing
+
+Please review `LICENSE.txt` before using or distributing Vise software. Third-party components remain subject to their respective licenses.
+
+## Disclaimer
+
+Vise software is provided as is, without warranty. Users are responsible for complying with applicable laws and third-party terms of service.
+
+**Developed by Lord Pig (@lord.pig) and the Vise community.**
