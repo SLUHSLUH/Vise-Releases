@@ -34,14 +34,14 @@
     "size_bytes":  4910592
 },
     {
-      "id": "vise-hub",
-      "name": "Vise Hub",
-      "status": "published",
-      "version": "1.1.0",
-      "release_tag": "hub-v1.1.0",
-      "asset": "Vise-Hub.exe",
-      "sha256": "6fd0e9ad5982c10589d64d6601cd5889c847ccfed65652b01712e1ac3ea6d867",
-      "size_bytes": 8250368
-    }
+    "id":  "vise-hub",
+    "name":  "Vise Hub",
+    "status":  "published",
+    "version":  "1.1.1",
+    "release_tag":  "hub-v1.1.1",
+    "asset":  "Vise-Hub.exe",
+    "sha256":  "efbe180b331d23273fbac33264f6d535f0ac14387242ed60bde109f3635a73cb",
+    "size_bytes":  8252928
+}
   ]
 }
