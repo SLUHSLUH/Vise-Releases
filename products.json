@@ -32,6 +32,16 @@
       "asset": "Vise-Optimizer.exe",
       "sha256": "3fe6e63b14bf4939001314b0893b20cee50ef15b9ce444618a98d81a6285365d",
       "size_bytes": 84992
+    },
+    {
+      "id": "vise-hub",
+      "name": "Vise Hub",
+      "status": "published",
+      "version": "1.1.0",
+      "release_tag": "hub-v1.1.0",
+      "asset": "Vise-Hub.exe",
+      "sha256": "6fd0e9ad5982c10589d64d6601cd5889c847ccfed65652b01712e1ac3ea6d867",
+      "size_bytes": 8250368
     }
   ]
 }
