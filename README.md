@@ -6,9 +6,9 @@ Welcome to the official Vise software distribution repository. This repository h
 
 | Product | Version |
 |---|---|
-| Vise Macro | V5.4 |
+| Vise Macro | V5.5 |
 | Vise AP Clash | V1.0 |
-| Vise PC Optimizer | V1.0 |
+| Vise PC Optimizer | V1.1 |
 
 ## Downloads
 
