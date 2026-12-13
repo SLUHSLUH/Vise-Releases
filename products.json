@@ -1,3 +1,4 @@
+
 {
   "schema_version": 1,
   "repository": "SLUHSLUH/Vise-Releases",
@@ -6,11 +7,11 @@
       "id": "vise-macro",
       "name": "Vise Macro",
       "status": "published",
-      "version": "5.4.0",
-      "release_tag": "macro-v5.4.0",
+      "version": "5.5.0",
+      "release_tag": "macro-v5.5.0",
       "asset": "Vise-Macro.exe",
-      "sha256": "a68319f80708a4ac796042cf3e2f8c32fe44c15d1c928488b98300bb84628cb6",
-      "size_bytes": 10173952
+      "sha256": "dabe863a870d01dcb4840acc9f7bc3603416735496bdaff11c03577817766486",
+      "size_bytes": 11328512
     },
     {
       "id": "vise-ap-clash",
