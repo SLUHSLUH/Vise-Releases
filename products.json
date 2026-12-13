@@ -23,16 +23,16 @@
       "sha256": "43fb1b02876182f31c5468e70fb6f235e89e1631c1aaffad3be66b27af86dc3a",
       "size_bytes": 5591040
     },
-    {
-      "id": "vise-pc-optimizer",
-      "name": "Vise PC Optimizer",
-      "status": "published",
-      "version": "1.0.0",
-      "release_tag": "optimizer-v1.0.0",
-      "asset": "Vise-Optimizer.exe",
-      "sha256": "3fe6e63b14bf4939001314b0893b20cee50ef15b9ce444618a98d81a6285365d",
-      "size_bytes": 84992
-    },
+  {
+    "id":  "vise-pc-optimizer",
+    "name":  "Vise PC Optimizer",
+    "status":  "published",
+    "version":  "1.1.0",
+    "release_tag":  "optimizer-v1.1.0",
+    "asset":  "Vise-Optimizer.exe",
+    "sha256":  "90e9f5ff8461b85574100d0fac3f03ef2fbb3b44cc7922b0a80729872d1aeb66",
+    "size_bytes":  4910592
+},
     {
       "id": "vise-hub",
       "name": "Vise Hub",
