@@ -3,15 +3,15 @@
   "schema_version": 1,
   "repository": "SLUHSLUH/Vise-Releases",
   "products": [
-    {
+   {
       "id": "vise-macro",
       "name": "Vise Macro",
       "status": "published",
-      "version": "5.5.0",
-      "release_tag": "macro-v5.5.0",
+      "version": "5.5.2",
+      "release_tag": "macro-v5.5.2",
       "asset": "Vise-Macro.exe",
-      "sha256": "dabe863a870d01dcb4840acc9f7bc3603416735496bdaff11c03577817766486",
-      "size_bytes": 11328512
+      "sha256": "dbcc713e121b5d458adf7e3149f6d38328959fb0c6346d0e6b6cbaa58d7f44fa",
+      "size_bytes": 11339264
     },
     {
       "id": "vise-ap-clash",
