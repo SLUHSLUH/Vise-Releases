@@ -6,11 +6,11 @@
       "id": "vise-macro",
       "name": "Vise Macro",
       "status": "published",
-      "version": "6.1.2",
-      "release_tag": "macro-v6.1.2",
+      "version": "6.3.2",
+      "release_tag": "macro-v6.3.2",
       "asset": "Vise-Macro.exe",
-      "sha256": "1878dfd60e80803157ded1a8874a260c75f7b6cf0c46be6a1a661580d6a46563",
-      "size_bytes": 10693632
+      "sha256": "ff21e0ce68e96b594deb78a3ea7727b59973fa8f3d91c06975e2342ee09b425f",
+      "size_bytes": 11155456
     },
     {
       "id": "vise-ap-clash",
