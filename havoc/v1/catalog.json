@@ -1,0 +1,50 @@
+{
+  "channel": "stable",
+  "expires_at": 1798861285,
+  "issued_at": 1797651685,
+  "products": [
+    {
+      "asset": "Vise-Macro.exe",
+      "id": "vise-macro",
+      "name": "Vise Macro",
+      "release_tag": "macro-v6.3.6",
+      "sha256": "c2620b3993c7edcb6ac741dd6bf20f3f9e9805b8a819bb200a9d1e721fe18feb",
+      "size_bytes": 10966016,
+      "status": "published",
+      "version": "6.3.6"
+    },
+    {
+      "asset": "Vise-Clash-Macro.exe",
+      "id": "vise-ap-clash",
+      "name": "Vise Clash Macro",
+      "release_tag": "ap-clash-v2.0.0",
+      "sha256": "fd32d51a7d6586dab80e8f14ed591e11542be64c77ce3f20d81e03525e6c99fa",
+      "size_bytes": 5641216,
+      "status": "published",
+      "version": "2.0.0"
+    },
+    {
+      "asset": "Vise-Optimizer.exe",
+      "id": "vise-pc-optimizer",
+      "name": "Vise Optimizer",
+      "release_tag": "optimizer-v1.1.0",
+      "sha256": "90e9f5ff8461b85574100d0fac3f03ef2fbb3b44cc7922b0a80729872d1aeb66",
+      "size_bytes": 4910592,
+      "status": "published",
+      "version": "1.1.0"
+    },
+    {
+      "asset": "Vise-Hub.exe",
+      "id": "vise-hub",
+      "name": "Vise Hub",
+      "release_tag": "hub-v2.0.2",
+      "sha256": "7f6a79c6def143ff0c1a4c8a0b41897c6819612926f4bf87b773e07bfaf0550e",
+      "size_bytes": 8754688,
+      "status": "published",
+      "version": "2.0.2"
+    }
+  ],
+  "repository": "SLUHSLUH/Vise-Releases",
+  "schema_version": 2,
+  "sequence": 1
+}
