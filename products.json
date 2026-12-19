@@ -32,15 +32,15 @@
       "sha256": "90e9f5ff8461b85574100d0fac3f03ef2fbb3b44cc7922b0a80729872d1aeb66",
       "size_bytes": 4910592
     },
-    {
-      "id": "vise-hub",
-      "name": "Vise Hub",
-      "status": "published",
-      "version": "2.0.1",
-      "release_tag": "hub-v2.0.1",
-      "asset": "Vise-Hub.exe",
-      "sha256": "77e59568edd607eeed5b857ddad0994d7f4d0e75e3c34c557612b9984ac19b1e",
-      "size_bytes": 7723008
-    }
+   {
+  "id": "vise-hub",
+  "name": "Vise Hub",
+  "status": "published",
+  "version": "2.0.3",
+  "release_tag": "hub-v2.0.3",
+  "asset": "Vise-Hub.exe",
+  "sha256": "be11a09a6911038a66df189d1618812c7fe9dce99eb8ed760d814bf7c583a95f",
+  "size_bytes": 8768512
+}
   ]
 }
