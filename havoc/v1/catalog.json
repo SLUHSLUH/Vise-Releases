@@ -1,7 +1,7 @@
 {
   "channel": "stable",
-  "expires_at": 1798861285,
-  "issued_at": 1797651685,
+  "expires_at": 1798862942,
+  "issued_at": 1797653342,
   "products": [
     {
       "asset": "Vise-Macro.exe",
@@ -37,14 +37,14 @@
       "asset": "Vise-Hub.exe",
       "id": "vise-hub",
       "name": "Vise Hub",
-      "release_tag": "hub-v2.0.2",
-      "sha256": "7f6a79c6def143ff0c1a4c8a0b41897c6819612926f4bf87b773e07bfaf0550e",
-      "size_bytes": 8754688,
+      "release_tag": "hub-v2.0.3",
+      "sha256": "be11a09a6911038a66df189d1618812c7fe9dce99eb8ed760d814bf7c583a95f",
+      "size_bytes": 8768512,
       "status": "published",
-      "version": "2.0.2"
+      "version": "2.0.3"
     }
   ],
   "repository": "SLUHSLUH/Vise-Releases",
   "schema_version": 2,
-  "sequence": 1
+  "sequence": 2
 }
