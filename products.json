@@ -6,11 +6,11 @@
       "id": "vise-macro",
       "name": "Vise Macro",
       "status": "published",
-      "version": "6.3.6",
-      "release_tag": "macro-v6.3.6",
+      "version": "6.4.7",
+      "release_tag": "macro-v6.4.7",
       "asset": "Vise-Macro.exe",
-      "sha256": "c2620b3993c7edcb6ac741dd6bf20f3f9e9805b8a819bb200a9d1e721fe18feb",
-      "size_bytes": 10966016
+      "sha256": "bb32af7c31188d7f6b4db2e6ad8ef310abf7cf0d17af99437eed46f36f4d17ac",
+      "size_bytes": 13360640
     },
     {
       "id": "vise-ap-clash",
@@ -24,7 +24,7 @@
     },
     {
       "id": "vise-pc-optimizer",
-      "name": "Vise PC Optimizer",
+      "name": "Vise Optimizer",
       "status": "published",
       "version": "1.1.0",
       "release_tag": "optimizer-v1.1.0",
@@ -32,15 +32,15 @@
       "sha256": "90e9f5ff8461b85574100d0fac3f03ef2fbb3b44cc7922b0a80729872d1aeb66",
       "size_bytes": 4910592
     },
-   {
-  "id": "vise-hub",
-  "name": "Vise Hub",
-  "status": "published",
-  "version": "2.0.3",
-  "release_tag": "hub-v2.0.3",
-  "asset": "Vise-Hub.exe",
-  "sha256": "be11a09a6911038a66df189d1618812c7fe9dce99eb8ed760d814bf7c583a95f",
-  "size_bytes": 8768512
-}
+    {
+      "id": "vise-hub",
+      "name": "Vise Hub",
+      "status": "published",
+      "version": "2.0.3",
+      "release_tag": "hub-v2.0.3",
+      "asset": "Vise-Hub.exe",
+      "sha256": "be11a09a6911038a66df189d1618812c7fe9dce99eb8ed760d814bf7c583a95f",
+      "size_bytes": 8768512
+    }
   ]
 }
