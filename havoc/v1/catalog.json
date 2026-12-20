@@ -1,17 +1,17 @@
 {
   "channel": "stable",
-  "expires_at": 1798929853,
-  "issued_at": 1797720253,
+  "expires_at": 1798951042,
+  "issued_at": 1797741442,
   "products": [
     {
       "asset": "Vise-Macro.exe",
       "id": "vise-macro",
       "name": "Vise Macro",
-      "release_tag": "macro-v6.4.3",
-      "sha256": "dcdb4b3d348eeceec2def67d8a6450ff551c881aa20fdf7a1248fc868a6de254",
-      "size_bytes": 14493184,
+      "release_tag": "macro-v6.4.7",
+      "sha256": "bb32af7c31188d7f6b4db2e6ad8ef310abf7cf0d17af99437eed46f36f4d17ac",
+      "size_bytes": 13360640,
       "status": "published",
-      "version": "6.4.3"
+      "version": "6.4.7"
     },
     {
       "asset": "Vise-Clash-Macro.exe",
@@ -46,5 +46,5 @@
   ],
   "repository": "SLUHSLUH/Vise-Releases",
   "schema_version": 2,
-  "sequence": 3
+  "sequence": 5
 }
