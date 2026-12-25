@@ -1,7 +1,7 @@
 {
   "channel": "stable",
-  "expires_at": 1799168337,
-  "issued_at": 1797958737,
+  "expires_at": 1800853569,
+  "issued_at": 1798175169,
   "products": [
     {
       "asset": "Vise-Macro.exe",
@@ -46,5 +46,5 @@
   ],
   "repository": "SLUHSLUH/Vise-Releases",
   "schema_version": 2,
-  "sequence": 8
+  "sequence": 9
 }
