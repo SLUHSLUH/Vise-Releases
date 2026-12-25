@@ -42,6 +42,10 @@ If Windows reports that the Microsoft Visual C++ runtime is missing, install or 
 
 Do not download individual replacement DLLs from unofficial websites.
 
+## Community & Support
+
+[Join the official Vise Discord server](https://discord.gg/dUscMDA4bz) for community discussion, announcements, and support.
+
 ## Security & Transparency
 
 - Users are encouraged to independently inspect and review Vise software.
