@@ -11,14 +11,14 @@ This repository contains published releases, product metadata, checksums, HAVOC 
 | Vise Macro | 6.5.2 | Published |
 | Vise Clash Macro | 2.0.0 | Published |
 | Vise Optimizer | 1.1.0 | Published |
-| Vise Hub | 2.0.3 | Published |
+| Vise Hub | 2.1.0 | Published |
 
 For the current machine-readable versions and release metadata, see [products.json](products.json).
 
 ## Downloads & Updates
 
 - [Official GitHub releases](https://github.com/SLUHSLUH/Vise-Releases/releases)
-- [Vise Hub](https://github.com/SLUHSLUH/Vise-Releases/releases/tag/hub-v2.0.3)
+- [Vise Hub](https://github.com/SLUHSLUH/Vise-Releases/releases/tag/hub-v2.1.0)
 
 Vise Hub provides a central place to manage Vise products and their updates. Use official release sources and do not substitute modified executables or third-party downloads.
 
