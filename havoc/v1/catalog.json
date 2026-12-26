@@ -1,7 +1,7 @@
 {
   "channel": "stable",
-  "expires_at": 1800915364,
-  "issued_at": 1798236964,
+  "expires_at": 1800986960,
+  "issued_at": 1798308560,
   "products": [
     {
       "asset": "Vise-Macro.exe",
@@ -27,11 +27,11 @@
       "asset": "Vise-Optimizer.exe",
       "id": "vise-pc-optimizer",
       "name": "Vise Optimizer",
-      "release_tag": "optimizer-v1.1.0",
-      "sha256": "90e9f5ff8461b85574100d0fac3f03ef2fbb3b44cc7922b0a80729872d1aeb66",
-      "size_bytes": 4910592,
+      "release_tag": "optimizer-v2.0.0",
+      "sha256": "61ffa5ba4a5478d3dcc637cde1061e10ed567ee40d3c47d44a77b188fa935865",
+      "size_bytes": 5454848,
       "status": "published",
-      "version": "1.1.0"
+      "version": "2.0.0"
     },
     {
       "asset": "Vise-Hub.exe",
@@ -46,5 +46,5 @@
   ],
   "repository": "SLUHSLUH/Vise-Releases",
   "schema_version": 2,
-  "sequence": 11
+  "sequence": 12
 }
