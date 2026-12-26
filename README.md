@@ -10,7 +10,7 @@ This repository contains published releases, product metadata, checksums, HAVOC 
 | --- | --- | --- |
 | Vise Macro | 6.5.2 | Published |
 | Vise Clash Macro | 2.0.0 | Published |
-| Vise Optimizer | 1.1.0 | Published |
+| Vise Optimizer | 2.0.0 | Published |
 | Vise Hub | 2.1.0 | Published |
 
 For the current machine-readable versions and release metadata, see [products.json](products.json).
