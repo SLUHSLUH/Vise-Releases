@@ -16,11 +16,11 @@
       "id": "vise-ap-clash",
       "name": "Vise Clash Macro",
       "status": "published",
-      "version": "2.0.0",
-      "release_tag": "ap-clash-v2.0.0",
+      "version": "3.0.0",
+      "release_tag": "ap-clash-v3.0.0",
       "asset": "Vise-Clash-Macro.exe",
-      "sha256": "fd32d51a7d6586dab80e8f14ed591e11542be64c77ce3f20d81e03525e6c99fa",
-      "size_bytes": 5641216
+      "sha256": "da3cacdf9767fede21e6b489631a454937b8d0c9ed87a1b863c51c77ee2b180b",
+      "size_bytes": 371712
     },
     {
       "id": "vise-pc-optimizer",
