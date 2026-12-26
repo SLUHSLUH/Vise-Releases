@@ -36,11 +36,11 @@
       "id": "vise-hub",
       "name": "Vise Hub",
       "status": "published",
-      "version": "2.1.0",
-      "release_tag": "hub-v2.1.0",
+      "version": "2.1.1",
+      "release_tag": "hub-v2.1.1",
       "asset": "Vise-Hub.exe",
-      "sha256": "9abc3cd8b1b8852f8cc4622cf4c5cfa66bb8f854f5d7c91de3b6c58e305cff6d",
-      "size_bytes": 8868352
+      "sha256": "9251123db5dc1f97b812f27b5edcb1705e1f85005266893c490140e42d4776e2",
+      "size_bytes": 9191936
     }
   ]
 }
